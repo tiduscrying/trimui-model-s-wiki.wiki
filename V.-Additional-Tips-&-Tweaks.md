@@ -71,6 +71,24 @@ Due to the TrimUI Model S/PowKiddy A66 lacking a dedicated headphone jack, a USB
 * [onn. Auxiliary 3.5mm to USB-C Adapter](https://www.walmart.com/ip/onn-Auxiliary-3-5mm-to-USB-C-Audio-Adapter/768183745) | ~$5.00 USD
 
 **Do note** that some reports have mentioned using USB-C for audio can cause stuttering or lag while playing games on both custom launchers and the stock UI. 
+## Dimming the power LED
+The bright, blue power LED might be a _bit_ irritating to look at over time. MinUI creator shauninman did a video detailing how to dim it just a bit. From the description on YouTube: 
+> What you’ll need:
+> - T6 screwdriver
+> - masking tape
+> - black fine point Sharpie marker
+
+> Some tips:
+> - to avoid stripping the screws you can place a rubber band between the screw and the driver
+> - to get the board free of the posts just push the D-pad and YXBA buttons through the front plate
+> - before putting it back together tape the L, R, and SELECT/MENU/START buttons in place on the front plate
+> - if the screen mask comes loose just place it back in the screen notch on the front plate, thick edge at the top
+> - the rubber button pads have a flat edge, that edge should be against the outside of the device
+> - when re-inserting the board, angle the top into the already taped L/R buttons at first but try to lay it flat over the posts or you might have some trouble with clearances on the bottom posts
+
+> Good luck, and like I told my 5 year old, it’s pretty easy, just be patient (and don’t force anything) :D
+
+[![Dimming the Trimui Model S LEDs](https://img.youtube.com/vi/TZPOsdrt0s4/0.jpg)](https://www.youtube.com/watch?v=TZPOsdrt0s4)
 
 ## Replacing (or Upgrading) the Battery
 The battery in the TrimUI Model S/PowKiddy A66 is a **3.7v 500mAh 303450 Li-Po** ([Amazon US](https://www.amazon.com/s?k=3.7V+500mAh+303450+Lipo&ref=nb_sb_noss) | [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20210828174533&SearchText=3.7V+500mAh+303450+Lipo)). This can either be replaced with the same battery or upgraded if you are willing to 3D print a replacement back shell for your device to accommodate the additional thickness. Liartes has created this 3D model that can be printed to fit the new battery available via [Thingiverse](https://www.thingiverse.com/thing:4902935).
